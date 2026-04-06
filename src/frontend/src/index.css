@@ -1,0 +1,111 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+
+    /* Indian Government Portal Palette */
+    --background: 0.972 0.004 247;
+    --foreground: 0.165 0.018 264;
+
+    /* Card: white */
+    --card: 1 0 0;
+    --card-foreground: 0.165 0.018 264;
+
+    /* Popover: white */
+    --popover: 1 0 0;
+    --popover-foreground: 0.165 0.018 264;
+
+    /* Primary: Green #138808 */
+    --primary: 0.503 0.163 142;
+    --primary-foreground: 1 0 0;
+
+    /* Secondary: light green tint */
+    --secondary: 0.94 0.025 142;
+    --secondary-foreground: 0.503 0.163 142;
+
+    /* Muted */
+    --muted: 0.955 0.008 247;
+    --muted-foreground: 0.49 0.015 247;
+
+    /* Accent: Saffron #FF9933 */
+    --accent: 0.739 0.163 62;
+    --accent-foreground: 1 0 0;
+
+    /* Destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+
+    /* Border */
+    --border: 0.917 0.006 264;
+    --input: 0.917 0.006 264;
+    --ring: 0.503 0.163 142;
+
+    /* Custom */
+    --navy: 0.248 0.12 264;
+    --saffron: 0.713 0.155 67;
+    --saffron-bright: 0.739 0.163 62;
+    --footer-bg: 0.905 0.048 72;
+
+    /* Charts */
+    --chart-1: 0.503 0.163 142;
+    --chart-2: 0.739 0.163 62;
+    --chart-3: 0.248 0.12 264;
+    --chart-4: 0.577 0.245 27.325;
+    --chart-5: 0.696 0.17 162.48;
+
+    /* Sidebar */
+    --sidebar: 1 0 0;
+    --sidebar-foreground: 0.165 0.018 264;
+    --sidebar-primary: 0.503 0.163 142;
+    --sidebar-primary-foreground: 1 0 0;
+    --sidebar-accent: 0.94 0.025 142;
+    --sidebar-accent-foreground: 0.503 0.163 142;
+    --sidebar-border: 0.917 0.006 264;
+    --sidebar-ring: 0.503 0.163 142;
+  }
+
+  *,
+  *::before,
+  *::after {
+    @apply border-border;
+    box-sizing: border-box;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    overflow-x: hidden;
+  }
+
+  html {
+    font-size: 16px;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    overscroll-behavior-y: contain;
+  }
+
+  /* Safe area support for notched phones */
+  .safe-top {
+    padding-top: env(safe-area-inset-top);
+  }
+  .safe-bottom {
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+}
